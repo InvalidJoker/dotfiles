@@ -1,0 +1,19 @@
+{
+  "model": "opus",
+  "hooks": {},
+  "enabledPlugins": {
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true
+  },
+  "effortLevel": "high",
+  "theme": "auto",
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Never create a git commit whose message contains a Co-Authored-By trailer or any other line attributing the commit to Claude, Anthropic or an AI assistant, and never commit with an author other than the user's own git identity (user.name / user.email)",
+      "Never add or change dependency entries by directly editing a manifest file (package.json, Cargo.toml, pyproject.toml, go.mod, etc.) when the package manager can do it (e.g. `pnpm add`, `cargo add`, `uv add`, `go get`); install through the package manager instead. If editing by hand is unavoidable, ask the user first",
+      "Never use npm or yarn in Node.js projects; always use pnpm"
+    ]
+  }
+}

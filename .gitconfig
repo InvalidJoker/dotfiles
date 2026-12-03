@@ -1,0 +1,26 @@
+[user]
+	email = 0limitdev@gmail.com
+	name = InvalidJoker
+	signingkey = /Users/jannis/.ssh/id_rsa.pub
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[commit]
+	gpgsign = true
+[gpg]
+	commitsign = true
+	format = ssh
+[tag]
+	gpgSign = true
+[gitbutler]
+	aiModelProvider = anthropic
+[coderabbit]
+	machineId = cli/bf66983f5e02435980093f2da005fc7e
+[merge]
+	conflictStyle = diff3
+[core]
+	excludesFile = ~/.gitignore_global
+	editor = zed --wait
+	autocrlf = input
